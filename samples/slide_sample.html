@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SlideFlow Sample - タイトルスライド</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f0f0f0;
+      font-family: "Meiryo", "メイリオ", sans-serif;
+    }
+    .slide {
+      width: 1280px;
+      height: 720px;
+      position: relative;
+      background: #ffffff;
+      margin: 20px auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      overflow: hidden;
+    }
+    .sf-title {
+      position: absolute;
+      margin: 0;
+    }
+    .sf-subtitle {
+      position: absolute;
+      margin: 0;
+    }
+    .sf-shape {
+      position: absolute;
+    }
+    .sf-text {
+      position: absolute;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- スライド1: タイトルスライド -->
+  <div class="slide" data-slide-number="1">
+    <!-- 上部アクセントバー -->
+    <div class="sf-shape" style="left: 0; top: 0; width: 1280px; height: 8px; background: #0066cc;"></div>
+    
+    <!-- メインタイトル -->
+    <h1 class="sf-title" style="left: 100px; top: 260px; width: 1080px; font-size: 52px; color: #1a1a1a; font-weight: bold;">
+      SlideFlow Agent デモ
+    </h1>
+    
+    <!-- サブタイトル -->
+    <h2 class="sf-subtitle" style="left: 100px; top: 350px; width: 1080px; font-size: 28px; color: #666666; font-weight: normal;">
+      HTML/CSSからPowerPointを生成するAIエージェント
+    </h2>
+    
+    <!-- 日付 -->
+    <p class="sf-text" style="left: 100px; top: 620px; font-size: 18px; color: #888888;">
+      2026年1月17日
+    </p>
+    
+    <!-- 下部アクセントライン -->
+    <div class="sf-shape" style="left: 100px; top: 420px; width: 400px; height: 4px; background: #0066cc;"></div>
+  </div>
+
+  <!-- スライド2: 箇条書きスライド -->
+  <div class="slide" data-slide-number="2">
+    <!-- タイトル -->
+    <h1 class="sf-title" style="left: 60px; top: 40px; width: 1160px; font-size: 36px; color: #1a1a1a; font-weight: bold;">
+      SlideFlow Agentの特徴
+    </h1>
+    
+    <!-- タイトル下線 -->
+    <div class="sf-shape" style="left: 60px; top: 100px; width: 240px; height: 4px; background: #0066cc;"></div>
+    
+    <!-- 箇条書き -->
+    <ul class="sf-list" style="position: absolute; left: 80px; top: 140px; width: 1100px; font-size: 26px; color: #333333; line-height: 2.2; padding-left: 30px; margin: 0;">
+      <li>HTML/CSSを中間言語として活用</li>
+      <li>AIが生成したデザインをそのままPPTXに変換</li>
+      <li>テキスト・図形は編集可能なネイティブオブジェクトとして出力</li>
+      <li>人の手による「ラストワンマイルの修正」が可能</li>
+    </ul>
+  </div>
+
+  <!-- スライド3: 2カラムレイアウト -->
+  <div class="slide" data-slide-number="3">
+    <!-- タイトル -->
+    <h1 class="sf-title" style="left: 60px; top: 40px; font-size: 32px; color: #1a1a1a; font-weight: bold;">
+      システムアーキテクチャ
+    </h1>
+    
+    <!-- 左カラム背景 -->
+    <div class="sf-shape" style="left: 40px; top: 120px; width: 580px; height: 560px; background: #f5f5f5; border: 1px solid #e0e0e0;"></div>
+    
+    <!-- 中央の円：Core Platform -->
+    <div class="sf-circle" style="left: 200px; top: 300px; width: 180px; height: 180px; background: #6b3fa0; border-radius: 50%;"></div>
+    <p class="sf-text" style="left: 220px; top: 360px; width: 140px; font-size: 16px; color: #ffffff; text-align: center; font-weight: bold;">
+      Semantic<br>Kernel<br>Agent
+    </p>
+    
+    <!-- 上部ボックス: Gemini -->
+    <div class="sf-shape" style="left: 235px; top: 180px; width: 110px; height: 50px; background: #4285f4; border-radius: 4px;"></div>
+    <p class="sf-text" style="left: 250px; top: 193px; font-size: 14px; color: #ffffff; font-weight: bold;">Gemini</p>
+    
+    <!-- 下部ボックス: PPTX -->
+    <div class="sf-shape" style="left: 235px; top: 510px; width: 110px; height: 50px; background: #d04423; border-radius: 4px;"></div>
+    <p class="sf-text" style="left: 250px; top: 523px; font-size: 14px; color: #ffffff; font-weight: bold;">PPTX</p>
+    
+    <!-- 接続線（矢印代わり） -->
+    <div class="sf-connector" style="left: 288px; top: 230px; width: 4px; height: 70px; background: #cccccc;"></div>
+    <div class="sf-connector" style="left: 288px; top: 480px; width: 4px; height: 30px; background: #cccccc;"></div>
+    
+    <!-- 右カラム背景 -->
+    <div class="sf-shape" style="left: 660px; top: 120px; width: 580px; height: 560px; background: #fafafa;"></div>
+    
+    <!-- 右カラムタイトル -->
+    <h2 class="sf-subtitle" style="left: 700px; top: 140px; font-size: 24px; color: #1a1a1a; font-weight: bold;">
+      処理フロー
+    </h2>
+    
+    <!-- フロー説明 -->
+    <ul class="sf-list" style="position: absolute; left: 700px; top: 200px; width: 500px; font-size: 20px; color: #333333; line-height: 2.0; padding-left: 24px; margin: 0;">
+      <li>ユーザーがMarkdown/プロンプトを入力</li>
+      <li>Semantic KernelがGeminiを呼び出し</li>
+      <li>AIがHTML/CSSを生成</li>
+      <li>BeautifulSoupでHTMLをパース</li>
+      <li>python-pptxでPPTXに変換</li>
+      <li>編集可能なPPTXをダウンロード</li>
+    </ul>
+  </div>
+</body>
+</html>

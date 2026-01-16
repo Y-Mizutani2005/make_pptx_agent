@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* テーマ定義: Tech Comparison Style */
+        :root {
+            /* ChatGPTイメージ (Green/Teal) */
+            --gpt-color: #10a37f;
+            /* Geminiイメージ (Blue) */
+            --gemini-color: #4285f4;
+
+            /* 共通カラー */
+            --text-color: #333333;
+            --text-light: #666666;
+            --background-color: #ffffff;
+            --card-bg: #f8f9fa;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f0f0f0;
+            font-family: "Meiryo", "Arial", sans-serif;
+        }
+
+        /* キャンバス定義 1280x720 */
+        .slide {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background: var(--background-color);
+            margin: 20px auto;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        /* 必須クラスのスタイル */
+        .sf-title {
+            position: absolute;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .sf-subtitle {
+            position: absolute;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .sf-heading {
+            position: absolute;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .sf-text {
+            position: absolute;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .sf-list {
+            position: absolute;
+            margin: 0;
+            padding-left: 1.2em;
+            line-height: 1.8;
+        }
+
+        .sf-shape {
+            position: absolute;
+            border: none;
+        }
+
+        .sf-circle {
+            position: absolute;
+            border-radius: 50%;
+        }
+
+        /* ヘルパークラス（文字揃えなど） */
+        .text-center {
+            text-align: center;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="slide" data-slide-number="1">
+
+        <div class="sf-shape" style="left: 0px; top: 0px; width: 640px; height: 15px; background: var(--gpt-color);">
+        </div>
+
+        <div class="sf-shape"
+            style="left: 640px; top: 0px; width: 640px; height: 15px; background: var(--gemini-color);"></div>
+
+        <h1 class="sf-title text-center"
+            style="left: 140px; top: 260px; width: 1000px; font-size: 56px; color: var(--text-color);">
+            生成AI ユーザー数比較
+        </h1>
+
+        <h2 class="sf-subtitle text-center"
+            style="left: 140px; top: 350px; width: 1000px; font-size: 32px; color: var(--text-light);">
+            ChatGPT vs Gemini 市場浸透度と成長率
+        </h2>
+
+        <div class="sf-circle"
+            style="left: 300px; top: 480px; width: 60px; height: 60px; background: var(--gpt-color); opacity: 0.8;">
+        </div>
+
+        <p class="sf-text text-center"
+            style="left: 590px; top: 485px; width: 100px; font-size: 36px; color: #999; font-weight: bold;">VS</p>
+
+        <div class="sf-circle"
+            style="left: 920px; top: 480px; width: 60px; height: 60px; background: var(--gemini-color); opacity: 0.8;">
+        </div>
+
+    </div>
+
+    <div class="slide" data-slide-number="2">
+
+        <h1 class="sf-title" style="left: 60px; top: 40px; width: 800px; font-size: 36px; color: var(--text-color);">
+            推定ユーザー数と利用動向
+        </h1>
+
+        <div class="sf-shape" style="left: 60px; top: 100px; width: 1160px; height: 2px; background: #e0e0e0;"></div>
+
+        <div class="sf-shape"
+            style="left: 60px; top: 140px; width: 560px; height: 520px; background: var(--card-bg); border-top: 6px solid var(--gpt-color);">
+        </div>
+
+        <h3 class="sf-heading" style="left: 100px; top: 180px; width: 480px; font-size: 32px; color: var(--gpt-color);">
+            ChatGPT (OpenAI)
+        </h3>
+
+        <p class="sf-text" style="left: 100px; top: 240px; width: 480px; font-size: 18px; color: var(--text-light);">
+            推定月間アクティブユーザー (MAU)</p>
+        <p class="sf-text"
+            style="left: 100px; top: 270px; width: 480px; font-size: 48px; color: var(--text-color); font-weight: bold;">
+            約 20億人<span style="font-size: 24px; font-weight: normal;">/月</span>
+        </p>
+
+        <ul class="sf-list" style="left: 100px; top: 360px; width: 480px; font-size: 22px; color: var(--text-color);">
+            <li>圧倒的な初期認知度とブランド力</li>
+            <li>Webサイト訪問者数で世界トップクラス</li>
+            <li>開発者向けAPI利用が非常に多い</li>
+            <li>有料版 (Plus) の普及率が高い</li>
+        </ul>
+
+        <div class="sf-shape"
+            style="left: 660px; top: 140px; width: 560px; height: 520px; background: var(--card-bg); border-top: 6px solid var(--gemini-color);">
+        </div>
+
+        <h3 class="sf-heading"
+            style="left: 700px; top: 180px; width: 480px; font-size: 32px; color: var(--gemini-color);">
+            Gemini (Google)
+        </h3>
+
+        <p class="sf-text" style="left: 700px; top: 240px; width: 480px; font-size: 18px; color: var(--text-light);">
+            推定月間アクティブユーザー (MAU)</p>
+        <p class="sf-text"
+            style="left: 700px; top: 270px; width: 480px; font-size: 48px; color: var(--text-color); font-weight: bold;">
+            急成長中<span style="font-size: 24px; font-weight: normal;"> (Android統合)</span>
+        </p>
+
+        <ul class="sf-list" style="left: 700px; top: 360px; width: 480px; font-size: 22px; color: var(--text-color);">
+            <li>Android端末への標準搭載による急増</li>
+            <li>Google Workspace連携が強み</li>
+            <li>検索エンジンからのシームレスな流入</li>
+            <li>モバイルアプリ版の成長率が高い</li>
+        </ul>
+
+        <p class="sf-text text-right" style="left: 660px; top: 680px; width: 560px; font-size: 14px; color: #999;">
+            ※数値は2024-2025年時点の各種Webトラフィック推定に基づく概算です
+        </p>
+
+    </div>
+
+</body>
+
+</html>
